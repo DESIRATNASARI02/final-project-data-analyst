@@ -28,7 +28,7 @@ Belum diketahui apakah negara dengan proporsi kawasan lindung yang lebih besar b
 
 ## 🎯 Ruang Lingkup & Sumber Data
 * **Unit Analisis:** Tingkat negara (196 negara)
-* **Periode Data:** 2013 – 2024 *(mengikuti ketersediaan data kawasan lindung)*
+* **Periode Data:** 2023 – 2024 *(mengikuti ketersediaan data kawasan lindung)*
 * **Sumber Utama:** [Our World in Data](https://ourworldindata.org/), yang mengolah dan menggabungkan data dari:
   * **Global Forest Watch** (Data kehilangan tutupan pohon & penyebab deforestasi)
   * **FAO** (Statistik luas kawasan hutan)
